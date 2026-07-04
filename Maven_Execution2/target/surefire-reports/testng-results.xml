@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[****<<<<<<<>>>>>>>++++**Hi FROM MAVEN CMD LINE 3**++++ *****]]>
+    </line>
+    <line>
+      <![CDATA[****<<<<<<<>>>>>>>++++**Hi FROM MAVEN CMD LINE 4**++++ *****]]>
+    </line>
+    <line>
+      <![CDATA[****<<<<<<<>>>>>>>++++**Hi FROM MAVEN CMD LINE 2**++++ *****]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-07-03T10:04:37 IST" name="BatchSuite_testng.xml" finished-at="2026-07-03T10:04:37 IST" duration-ms="56">
+    <groups>
+    </groups>
+    <test started-at="2026-07-03T10:04:37 IST" name="Test" finished-at="2026-07-03T10:04:37 IST" duration-ms="56">
+      <class name="MavenDemo.MavenDemoExecution4Test">
+        <test-method signature="mavendemoexecutiontest()[pri:0, instance:MavenDemo.MavenDemoExecution4Test@47542153]" started-at="2026-07-03T10:04:37 IST" name="mavendemoexecutiontest" finished-at="2026-07-03T10:04:37 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[****<<<<<<<>>>>>>>++++**Hi FROM MAVEN CMD LINE 4**++++ *****]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- mavendemoexecutiontest -->
+      </class> <!-- MavenDemo.MavenDemoExecution4Test -->
+      <class name="MavenDemo.MavenDemoExecution2Test">
+        <test-method signature="mavendemoexecutiontest()[pri:0, instance:MavenDemo.MavenDemoExecution2Test@33afa13b]" started-at="2026-07-03T10:04:37 IST" name="mavendemoexecutiontest" finished-at="2026-07-03T10:04:37 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[****<<<<<<<>>>>>>>++++**Hi FROM MAVEN CMD LINE 2**++++ *****]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- mavendemoexecutiontest -->
+      </class> <!-- MavenDemo.MavenDemoExecution2Test -->
+      <class name="MavenDemo.MavenDemoExecution3Test">
+        <test-method signature="mavendemoexecutiontest()[pri:0, instance:MavenDemo.MavenDemoExecution3Test@77167fb7]" started-at="2026-07-03T10:04:37 IST" name="mavendemoexecutiontest" finished-at="2026-07-03T10:04:37 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[****<<<<<<<>>>>>>>++++**Hi FROM MAVEN CMD LINE 3**++++ *****]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- mavendemoexecutiontest -->
+      </class> <!-- MavenDemo.MavenDemoExecution3Test -->
+    </test> <!-- Test -->
+  </suite> <!-- BatchSuite_testng.xml -->
+</testng-results>
